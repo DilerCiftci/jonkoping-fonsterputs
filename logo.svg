@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="96" viewBox="0 0 432 96" fill="none" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Jönköping Fönsterputs</title>
+  <rect x="4" y="10" width="76" height="76" rx="19" fill="#0F172A"/>
+  <rect x="19" y="24" width="46" height="48" rx="5" stroke="#67E8F9" stroke-width="4"/>
+  <path d="M42 26v44M21 48h42" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="m59 24 3-7m3 13 7-3" stroke="#67E8F9" stroke-width="3" stroke-linecap="round"/>
+  <text x="96" y="58" fill="#0F172A" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.7">Jönköping Fönsterputs</text>
+</svg>
